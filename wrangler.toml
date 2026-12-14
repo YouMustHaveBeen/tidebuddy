@@ -1,0 +1,15 @@
+name = "tidebuddy"
+main = "src/index.ts"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+# Секреты (задаются командой wrangler secret put, в репозиторий не попадают):
+# BOT_TOKEN       - токен бота от @BotFather
+# WEBHOOK_SECRET  - случайная строка для защиты webhook и /setup
+# ALLOWED_IDS     - Telegram ID тех, кому бот отвечает, через запятую (например 123456789,987654321)
+
+# Шрифт для картинки подключается как бинарные данные.
+[[rules]]
+type = "Data"
+globs = ["**/*.ttf"]
+fallthrough = true
